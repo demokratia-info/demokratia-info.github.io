@@ -1,8 +1,291 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2264,
+  "paperCount": 2274,
   "papers": [
+    {
+      "slug": "hitman-arab-national-team-identity",
+      "file": "hitman-arab-national-team-identity.html",
+      "permalink": "/hitman-arab-national-team-identity.html",
+      "sortKey": 202611290010,
+      "titleHe": "שחקנים ערבים בנבחרת ישראל: בין הכלה ספורטיבית לזהות ושייכות",
+      "paperTitle": "Exclusion, inclusion, and the multiple identities of a national minority: Israeli soccer players in the national team",
+      "authorsCardHe": "גדי היטמן, עמיחי אלפרוביץ",
+      "sourceAuthors": [
+        "Gadi Hitman",
+        "Amichai Alperovich"
+      ],
+      "journal": "National Identities, 25(5): 517-529",
+      "dateText": "פורסם מקוון ב־23 באוגוסט 2023",
+      "doiUrl": "https://doi.org/10.1080/14608944.2023.2248906",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/hitman-arab-national-team-identity.jpg",
+        "altHe": "מבט מן האוויר על אצטדיון סמי עופר בחיפה, צילום המחשה לזירת הכדורגל בישראל",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "מחקר על שחקנים ערבים בנבחרת ישראל מציע את מושג ההכלה האינסטרומנטלית: השתלבות בזירה יוקרתית שאינה מבטלת הדרה מחוצה לה. ראיונות ותיעוד עיתונאי מצביעים על זהויות משולבות ועל מרכזיות המשפחה, הקהילה והקריירה בהבנת הייצוג הלאומי.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "gat-iraqi-jewish-minority",
+      "file": "gat-iraqi-jewish-minority.html",
+      "permalink": "/gat-iraqi-jewish-minority.html",
+      "sortKey": 202611290009,
+      "titleHe": "יהודי עיראק בשנים 1921–1951: מהשתלבות אזרחית לאפליה ולעקירה",
+      "paperTitle": "Iraq and its Jewish minority: from the establishment of the state to the great Jewish immigration 1921-1951",
+      "authorsCardHe": "משה גת",
+      "sourceAuthors": [
+        "Moshe Gat"
+      ],
+      "journal": "Israel Affairs, 30(2): 201-219",
+      "dateText": "פורסם מקוון ב־23 בפברואר 2024",
+      "doiUrl": "https://doi.org/10.1080/13537121.2024.2318157",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/gat-iraqi-jewish-minority.jpg",
+        "altHe": "מבט על שכונת בתים מסורתיים בבגדאד בשנת 1932",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "משה גת מתאר את השינוי במעמד יהודי עיראק מהקמת הממלכה ועד יציאת רוב הקהילה. המאמר קושר את נסיגת השוויון, הפגיעה הפיזית והאפליה המדינתית לתהליך העקירה, ומדגים את שבריריות ההשתלבות של מיעוט כשההגנה האזרחית נשחקת.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "gewirtz-meydan-minority-youth-war",
+      "file": "gewirtz-meydan-minority-youth-war.html",
+      "permalink": "/gewirtz-meydan-minority-youth-war.html",
+      "sortKey": 202611290008,
+      "titleHe": "צעירים ממיעוטים מיניים ומגדריים בזמן מלחמה: שייכות, נראות וגישה לתמיכה",
+      "paperTitle": "Sexual and gender minority youth in Israel navigating war and marginalization: Perspectives of mental health professionals",
+      "authorsCardHe": "עטרת גבירץ־מידן, רות ברקוביץ, שיר מעוז",
+      "sourceAuthors": [
+        "Ateret Gewirtz-Meydan",
+        "Ruth Berkowitz",
+        "Shir Maoz"
+      ],
+      "journal": "Sexual and Gender Diversity in Social Services, 38(2): 307-329",
+      "dateText": "פורסם מקוון ב־16 במרץ 2026",
+      "doiUrl": "https://doi.org/10.1080/29933021.2026.2638831",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/gewirtz-meydan-minority-youth-war.jpg",
+        "altHe": "איור של מפגש תמיכה במרחב קהילתי, להמחשת הקשבה ושייכות של צעירים",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "ראיונות עם 20 אנשי מקצוע בבריאות הנפש מצביעים על הצטלבות בין מצוקת מלחמה לבין לחצי מיעוט בקרב צעירים בישראל. המחקר מתאר קונפליקטים של שייכות, הסתרת זהות וחסמים לשירותים מותאמים, וממקם נראות והכרה בזכויות בתוך הדיון בתמיכה ציבורית בזמן משבר.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "roznai-abuse-constituent-power",
+      "file": "roznai-abuse-constituent-power.html",
+      "permalink": "/roznai-abuse-constituent-power.html",
+      "sortKey": 202611290007,
+      "titleHe": "שימוש לרעה בסמכות המכוננת: כשהליך חוקתי תקין מחליש חוקתיות",
+      "paperTitle": "Clownstitutionalism:  Making a Joke of the Constitution  by Abuse of Constituent Power",
+      "authorsCardHe": "יניב רוזנאי",
+      "sourceAuthors": [
+        "Yaniv Roznai"
+      ],
+      "journal": "Jurídica Ibero. Revista Semestral del Departamento de Derecho de la Universidad Iberoamericana(15): 51-98",
+      "dateText": "1 בדצמבר 2023",
+      "doiUrl": "https://doi.org/10.48102/ji.15.220",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "democratic-backsliding-populism"
+      ],
+      "image": {
+        "src": "html_qa/roznai-abuse-constituent-power.jpg",
+        "altHe": "איור של נציגים הדנים במסמכים בחדר ועדה מול קהל, להמחשת שימוש פוליטי בכוח חוקתי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "יניב רוזנאי מצביע על תיקונים העומדים בדרישות פורמליות אך משמשים אינטרסים פוליטיים צרים ופוגעים בחוקתיות. הדיון בהתפתחות דוקטרינות שיפוטיות, ובייחוד ביחס לחוקי יסוד בישראל, מחדד את ההבחנה בין עמידה בהליך לבין שימוש ראוי בכוח חוקתי.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "roznai-okubasu-constitutional-settlements",
+      "file": "roznai-okubasu-constitutional-settlements.html",
+      "permalink": "/roznai-okubasu-constitutional-settlements.html",
+      "sortKey": 202611290006,
+      "titleHe": "הסכמות בין יריבים ושינוי חוקתי: קניה וישראל במבט השוואתי",
+      "paperTitle": "Stability of constitutional structures and identity amidst ‘political settlement’: lessons from Kenya and Israel",
+      "authorsCardHe": "יניב רוזנאי, דנקן מ׳ אוקובאסו",
+      "sourceAuthors": [
+        "Yaniv Roznai",
+        "Duncan M. Okubasu"
+      ],
+      "journal": "Comparative Constitutional Studies, 1(1): 101-123",
+      "dateText": "אוגוסט 2023",
+      "doiUrl": "https://doi.org/10.4337/ccs.2023.0017",
+      "topics": [
+        "constitutionalism-courts-rule-of-law"
+      ],
+      "image": {
+        "src": "html_qa/roznai-okubasu-constitutional-settlements.jpg",
+        "altHe": "איור של קבוצות אזרחים ונציגים בשיחה בחצר מוסד ציבורי, להמחשת הסכמות פוליטיות על כללי יסוד",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "יניב רוזנאי ודנקן אוקובאסו משווים בין יוזמת שינוי חוקתי בקניה לבין הסדרת ממשלת החילופים בישראל. הם מראים כיצד הסכמות פוליטיות עשויות להתגבר על מחסומי שינוי, ובוחנים את תפקיד בתי המשפט בהגנה על המבנה והזהות החוקתיים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "filc-radical-right-typology",
+      "file": "filc-radical-right-typology.html",
+      "permalink": "/filc-radical-right-typology.html",
+      "sortKey": 202611290005,
+      "titleHe": "ארבעה סוגים של ימין רדיקלי: לא כל ימין רדיקלי הוא פופוליסטי",
+      "paperTitle": "The radical right and populism: a typology",
+      "authorsCardHe": "דני פילק, גיא בן־פורת",
+      "sourceAuthors": [
+        "Dani Filc",
+        "Guy Ben-Porat"
+      ],
+      "journal": "Southeast European and Black Sea Studies, 26(4): 717-737",
+      "dateText": "פורסם מקוון ב־18 בנובמבר 2026",
+      "doiUrl": "https://doi.org/10.1080/14683857.2026.2747290",
+      "topics": [
+        "democratic-backsliding-populism"
+      ],
+      "image": {
+        "src": "html_qa/filc-radical-right-typology.jpg",
+        "altHe": "אולם בפרלמנט ההונגרי, צילום המחשה לזירה שבה פועלות מפלגות",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "דני פילק וגיא בן־פורת מבחינים בין ארבע צורות של ימין רדיקלי ומציעים להשוותן בחמישה ממדים פוליטיים. המיון מחדד כיצד לאומנות, הדרת זרים ואנטי־ליברליות מתחברות בדרכים שונות, ומונע צמצום של תופעות מובחנות לתווית פופוליזם אחת.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "shaanan-terrorism-political-orientation",
+      "file": "shaanan-terrorism-political-orientation.html",
+      "permalink": "/shaanan-terrorism-political-orientation.html",
+      "sortKey": 202611290004,
+      "titleHe": "חשיפה לטרור וכוונות אלימות כלפי רשויות: תפקידה של העמדה הפוליטית",
+      "paperTitle": "From Exposure to Action: The Role of Political Orientation in Shaping Responses to Terrorism and Ingroup-Directed Violent Intentions",
+      "authorsCardHe": "טל שאנן, סיון הירש־הופלר, יוליה אלעד־שטרנגר, דפנה קנטי",
+      "sourceAuthors": [
+        "Tal Shaanan",
+        "Sivan Hirsch-Hoefler",
+        "Julia Elad-Strenger",
+        "Daphna Canetti"
+      ],
+      "journal": "Terrorism and Political Violence: 1-16",
+      "dateText": "פורסם מקוון ב־22 באוקטובר 2026",
+      "doiUrl": "https://doi.org/10.1080/09546553.2026.2736789",
+      "topics": [
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/shaanan-terrorism-political-orientation.jpg",
+        "altHe": "איור של שני אנשים בחצר עירונית, להמחשת תגובות שונות לאיום וליחסים עם רשויות ציבוריות",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "מחקר אורך סביב מתקפת 7 באוקטובר קושר חשיפה לטרור לשינויים בכוונות אלימות כלפי רשויות בתוך קבוצת ההשתייכות, בכיוונים שונים לפי עמדה פוליטית. הממצא מדגיש שתגובה לאיום אינה אחידה, ושיש להבחין בין כוונות מדווחות לבין התנהגות בפועל.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "nuttman-shwartz-ranz-human-rights-training",
+      "file": "nuttman-shwartz-ranz-human-rights-training.html",
+      "permalink": "/nuttman-shwartz-ranz-human-rights-training.html",
+      "sortKey": 202611290003,
+      "titleHe": "לתרגם זכויות אדם לעבודה סוציאלית: מפגש לימודי בין ישראל להודו",
+      "paperTitle": "Human rights discourse during a short-term field placement abroad: An experience of social work students from Israel and India",
+      "authorsCardHe": "אורית נוטמן־שורץ, רבקה רנץ",
+      "sourceAuthors": [
+        "Orit Nuttman Shwartz",
+        "Rebecca Ranz"
+      ],
+      "journal": "International Social Work, 60(2): 283-296",
+      "dateText": "מרץ 2017",
+      "doiUrl": "https://doi.org/10.1177/0020872815598568",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/nuttman-shwartz-ranz-human-rights-training.jpg",
+        "altHe": "בניין במכללת פרגוסון בפונה שבהודו, צילום המחשה ללמידה אקדמית בהודו ולא אתר המחקר",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "מחקר על הכשרה משותפת לסטודנטים מישראל ומהודו מראה שהיכרות עם שיח זכויות אינה מבטיחה יכולת לפעול לפיו. בחינה עצמית של סטריאוטיפים, יחסי כוח ותחושת חוסר אונים סייעה למשתתפים לקשר בין סיוע לצרכים מיידיים לבין כבוד האדם ושוויון.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "gross-ni-aolain-emergency-scrutiny",
+      "file": "gross-ni-aolain-emergency-scrutiny.html",
+      "permalink": "/gross-ni-aolain-emergency-scrutiny.html",
+      "sortKey": 202611290002,
+      "titleHe": "זכויות אדם בשעת חירום: מדוע נדרשת ביקורת שיפוטית מחמירה",
+      "paperTitle": "From Discretion to Scrutiny: Revisiting the Application of the Margin of Appreciation Doctrine in the Context of Article 15 of the European Convention on Human Rights",
+      "authorsCardHe": "אורן גרוס, פיונואלה ני אוליין",
+      "sourceAuthors": [
+        "Oren Gross",
+        "Fionnuala Ní Aoláin"
+      ],
+      "journal": "Human Rights Quarterly, 23(3): 625-649",
+      "dateText": "אוגוסט 2001",
+      "doiUrl": "https://doi.org/10.1353/hrq.2001.0035",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/gross-ni-aolain-emergency-scrutiny.jpg",
+        "altHe": "אולם הדיונים בבית הדין האירופי לזכויות אדם בשטרסבורג",
+        "fitness": "high"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "אורן גרוס ופיונואלה ני אוליין טוענים שמצבי חירום מצדיקים פיקוח מחמיר על פגיעה בזכויות. בניתוח פסיקת בית הדין האירופי הם מציעים לצמצם את מרחב שיקול הדעת הניתן למדינות, במיוחד כשהחירום מתמשך והופך לשגרת ממשל.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "raz-disability-prenatal-choice",
+      "file": "raz-disability-prenatal-choice.html",
+      "permalink": "/raz-disability-prenatal-choice.html",
+      "sortKey": 202611290001,
+      "titleHe": "זכויות אנשים עם מוגבלות ובדיקות טרום־לידתיות: בחירה בלי הכוונה",
+      "paperTitle": "Disability Rights, Prenatal Diagnosis and Eugenics: A Cross‐Cultural View",
+      "authorsCardHe": "אביעד רז",
+      "sourceAuthors": [
+        "Aviad E. Raz"
+      ],
+      "journal": "Journal of Genetic Counseling, 14(3): 183-187",
+      "dateText": "יוני 2005",
+      "doiUrl": "https://doi.org/10.1007/s10897-005-0573-0",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/raz-disability-prenatal-choice.jpg",
+        "altHe": "איור של זוג ואשת מקצוע בשיחה שוויונית, להמחשת בחירה וכבוד לאנשים עם מוגבלות",
+        "fitness": "high"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "summaryHe": "ראיונות עם נציגי ארגוני מוגבלות בישראל מצביעים על שילוב בין תמיכה בבדיקות בהיריון לבין תמיכה בזכויות אנשים שנולדו עם מוגבלות. אביעד רז מראה שהעמדות בתוך הקהילה מגוונות, וקושר זאת לצורך בייעוץ שאינו מכתיב החלטה ומציג גם את אפשרויות החיים והתמיכה.",
+      "summarySourceStatus": "Based on full text"
+    },
     {
       "slug": "shultziner-self-esteem-protest-participation",
       "file": "shultziner-self-esteem-protest-participation.html",
