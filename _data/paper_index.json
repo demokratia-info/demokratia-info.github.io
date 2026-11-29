@@ -1,8 +1,290 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2274,
+  "paperCount": 2284,
   "papers": [
+    {
+      "slug": "shalhoub-khsheiboun-womens-voices",
+      "file": "shalhoub-khsheiboun-womens-voices.html",
+      "permalink": "/shalhoub-khsheiboun-womens-voices.html",
+      "sortKey": 202611300010,
+      "titleHe": "נשים פלסטיניות, הריסת בתים והקשבה בארגוני זכויות אדם",
+      "paperTitle": "Palestinian women's voices challenging human rights activism",
+      "authorsCardHe": "נאדירה שלהוב-קיבורקיאן, Sana Khsheiboun",
+      "sourceAuthors": [
+        "Nadera Shalhoub-Kevorkian",
+        "Sana Khsheiboun"
+      ],
+      "journal": "Women's Studies International Forum, 32(5): 354-362",
+      "dateText": "פורסם מקוון ב־6 בספטמבר 2009",
+      "doiUrl": "https://doi.org/10.1016/j.wsif.2009.07.012",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/shalhoub-khsheiboun-womens-voices.jpg",
+        "altHe": "איור של שיחה קשובה בין נשים בחצר בית, להמחשת מקומן של עדויות נשים בפעילות זכויות אדם",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "עדויות נשים מערערות על ההנחה שתיעוד פגיעה מבטיח סיוע. הגנה על זכויות מחייבת הקשבה לצרכים וליוזמות של הנפגעות.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "roniger-citizenship-argentina-uruguay",
+      "file": "roniger-citizenship-argentina-uruguay.html",
+      "permalink": "/roniger-citizenship-argentina-uruguay.html",
+      "sortKey": 202611300009,
+      "titleHe": "ארגנטינה ואורוגוואי: אזרחות והתמודדות עם פשעי הדיקטטורה",
+      "paperTitle": "Paths of Citizenship and the Legacy of Human Rights Violations: The Cases of Redemocratized Argentina and Uruguay",
+      "authorsCardHe": "לואיס רוניגר",
+      "sourceAuthors": [
+        "Luis Roniger"
+      ],
+      "journal": "Journal of Historical Sociology, 10(3): 270-309",
+      "dateText": "ספטמבר 1997",
+      "doiUrl": "https://doi.org/10.1111/1467-6443.00041",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/roniger-citizenship-argentina-uruguay.jpg",
+        "altHe": "בניין הפרלמנט במונטווידאו, צילום המחשה למוסדות האזרחיים באורוגוואי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "רוניגר קושר בין מסורות אזרחיות לבין הטיפול בפשעי שלטון צבאי. הסדרה משפטית והכרה ציבורית אינן תמיד מתלכדות.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "ginsburg-photography-soldiers-shoulders",
+      "file": "ginsburg-photography-soldiers-shoulders.html",
+      "permalink": "/ginsburg-photography-soldiers-shoulders.html",
+      "sortKey": 202611300008,
+      "titleHe": "צילום מעבר לכתפי חיילים: זכויות אדם ואחריות אזרחית",
+      "paperTitle": "Taking Pictures over Soldiers' Shoulders: Reporting on Human Rights Abuse from the Israeli Occupied Territories",
+      "authorsCardHe": "רותי גינזבורג",
+      "sourceAuthors": [
+        "Ruthie Ginsburg"
+      ],
+      "journal": "Journal of Human Rights, 10(1): 17-33",
+      "dateText": "פורסם מקוון ב־23 בפברואר 2011",
+      "doiUrl": "https://doi.org/10.1080/14754835.2011.546234",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/ginsburg-photography-soldiers-shoulders.jpg",
+        "altHe": "צילום ממחסום חווארה: חייל בגבו למצלמה ואדם מעבר למתקן המעבר",
+        "fitness": "high"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "גינזבורג בוחנת מדוע ארגוני זכויות ישראליים מצלמים דרך דמות החייל. המבט מפנה אחריות אל מי שפועלים בשם הציבור.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "cohen-ben-yehuda-counterculture",
+      "file": "cohen-ben-yehuda-counterculture.html",
+      "permalink": "/cohen-ben-yehuda-counterculture.html",
+      "sortKey": 202611300007,
+      "titleHe": "תרבות נגד: מתי הבטחת שחרור נעשית שליטה?",
+      "paperTitle": "Counter‐Cultural Movements and Totalitarian Democracy",
+      "authorsCardHe": "אריק כהן, נחמן בן-יהודה",
+      "sourceAuthors": [
+        "Erik Cohen",
+        "Nachman Ben-Yehuda"
+      ],
+      "journal": "Sociological Inquiry, 57(4): 372-393",
+      "dateText": "אוקטובר 1987",
+      "doiUrl": "https://doi.org/10.1111/j.1475-682x.1987.tb00245.x",
+      "topics": [
+        "public-opinion-polarization-violence",
+        "democratic-backsliding-populism"
+      ],
+      "image": {
+        "src": "html_qa/cohen-ben-yehuda-counterculture.jpg",
+        "altHe": "איור של דיון בקבוצה המזכירה את תרבות הנגד של שנות השישים והשבעים",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "כהן ובן־יהודה מבחינים בין תנועות שחרור פלורליסטיות לתנועות התובעות בלעדיות. הבטחת חירות עלולה להצדיק כפיפות ארגונית.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "chazan-democracy-nigeria-ghana",
+      "file": "chazan-democracy-nigeria-ghana.html",
+      "permalink": "/chazan-democracy-nigeria-ghana.html",
+      "sortKey": 202611300006,
+      "titleHe": "תכנון דמוקרטיה בניגריה ובגאנה: בין רפורמה מלמעלה להשתתפות",
+      "paperTitle": "Planning democracy in Africa: A comparative perspective on Nigeria and Ghana",
+      "authorsCardHe": "נעמי חזן",
+      "sourceAuthors": [
+        "Naomi Chazan"
+      ],
+      "journal": "Policy Sciences, 22(3-4): 325-357",
+      "dateText": "אוקטובר 1989",
+      "doiUrl": "https://doi.org/10.1007/bf00136323",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "democratic-backsliding-populism"
+      ],
+      "image": {
+        "src": "html_qa/chazan-democracy-nigeria-ghana.jpg",
+        "altHe": "מבט ממרכז הכנסים באקרה לעבר אזור הפרלמנט, צילום המחשה למרחב הציבורי בגאנה",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "חזן מראה שתוכנית מעבר אינה מבטיחה דמוקרטיזציה. היחסים בין מוסדות המדינה לקבוצות חברתיות מעצבים את תוצאותיה.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "marciano-biometric-surveillance-press",
+      "file": "marciano-biometric-surveillance-press.html",
+      "permalink": "/marciano-biometric-surveillance-press.html",
+      "sortKey": 202611300005,
+      "titleHe": "המאגר הביומטרי בעיתונות: ביטחון, פרטיות וביקורת אזרחית",
+      "paperTitle": "The Discursive Construction of Biometric Surveillance in the Israeli Press: Nationality, citizenship, and democracy",
+      "authorsCardHe": "אבי מרציאנו",
+      "sourceAuthors": [
+        "Avi Marciano"
+      ],
+      "journal": "Journalism Studies, 20(7): 972-990",
+      "dateText": "פורסם מקוון ב־3 במאי 2018; בגיליון מאי 2019",
+      "doiUrl": "https://doi.org/10.1080/1461670x.2018.1468723",
+      "topics": [
+        "public-opinion-polarization-violence",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/marciano-biometric-surveillance-press.jpg",
+        "altHe": "סריקת טביעות אצבע בנמל התעופה דאלס בארצות הברית, צילום המחשה לאיסוף מידע ביומטרי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "מרציאנו מוצא סיקור ביקורתי של הפרויקט הביומטרי בישראל. מומחיות אזרחית מערערת את בלעדיות המדינה בהגדרת הצורך במעקב.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "seginer-mahajna-minority-futures",
+      "file": "seginer-mahajna-minority-futures.html",
+      "permalink": "/seginer-mahajna-minority-futures.html",
+      "sortKey": 202611300004,
+      "titleHe": "עתידם של מתבגרים מקבוצות מיעוט: לימודים, קריירה ומשפחה",
+      "paperTitle": "Future Orientation in Cultural Transition: Acculturation Strategies of Youth From Three Minority Groups in Israel",
+      "authorsCardHe": "רחל סגינר, סאמי מחאג׳נה",
+      "sourceAuthors": [
+        "Rachel Seginer",
+        "Sami Mahajna"
+      ],
+      "journal": "New Directions for Child and Adolescent Development, 2018(160): 31-43",
+      "dateText": "פורסם מקוון ב־6 באפריל 2018",
+      "doiUrl": "https://doi.org/10.1002/cad.20238",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/seginer-mahajna-minority-futures.jpg",
+        "altHe": "איור של תלמידה בפתח ביתה לצד בת משפחה ומוסד לימודים ברקע, להמחשת שאיפות והמשכיות",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "שאיפות לימודיות יכולות להשתנות לצד המשכיות משפחתית. המחקר מציע להבין השתלבות דרך תחומי חיים שונים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "magdaci-political-debate-dynamics",
+      "file": "magdaci-political-debate-dynamics.html",
+      "permalink": "/magdaci-political-debate-dynamics.html",
+      "sortKey": 202611300003,
+      "titleHe": "מסר פוליטי שמופץ נגד כוונת שולחו: דינמיקת ויכוח ברשת",
+      "paperTitle": "Modeling the debate dynamics of political communication in social media networks",
+      "authorsCardHe": "אופיר מגדסי, יוגב מטלון, דן ימין",
+      "sourceAuthors": [
+        "Ofir Magdaci",
+        "Yogev Matalon",
+        "Dan Yamin"
+      ],
+      "journal": "Expert Systems with Applications, 206: 117782",
+      "dateText": "15 בנובמבר 2022",
+      "doiUrl": "https://doi.org/10.1016/j.eswa.2022.117782",
+      "topics": [
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/magdaci-political-debate-dynamics.jpg",
+        "altHe": "איור של נוסעים המשתמשים בטלפונים ברכבת, להמחשת המרחב היומיומי של תקשורת ברשת",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "תגובות מתנגדות עשויות להרחיב תפוצה ולהפוך את משמעות המסר. חשיפה אינה מדד מספיק להצלחה בתקשורת פוליטית.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "sznaider-compassion-child-welfare",
+      "file": "sznaider-compassion-child-welfare.html",
+      "permalink": "/sznaider-compassion-child-welfare.html",
+      "sortKey": 202611300002,
+      "titleHe": "חמלה ופיקוח: ילדים ופעולה אזרחית לרווחתם",
+      "paperTitle": "Compassion and Control: Children in Civil Society",
+      "authorsCardHe": "נתן שניידר",
+      "sourceAuthors": [
+        "Natan Sznaider"
+      ],
+      "journal": "Childhood, 4(2): 223-240",
+      "dateText": "מאי 1997",
+      "doiUrl": "https://doi.org/10.1177/0907568297004002006",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/sznaider-compassion-child-welfare.jpg",
+        "altHe": "איור היסטורי של הקשבה לילד ולהורה בחדר סיוע קהילתי, להמחשת חמלה ופעולה אזרחית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "שניידר מציע לבחון רפורמות לרווחת ילדים מעבר לפרשנות של שליטה בלבד. חמלה היא גם מניע לפעולה ציבורית.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "markowitz-culture-rights-recognition",
+      "file": "markowitz-culture-rights-recognition.html",
+      "permalink": "/markowitz-culture-rights-recognition.html",
+      "sortKey": 202611300001,
+      "titleHe": "תרבות כשפה של הכרה: גלובליזציה, זכויות ושייכות",
+      "paperTitle": "Talking about Culture: Globalization, human rights and anthropology",
+      "authorsCardHe": "פראן מרקוביץ",
+      "sourceAuthors": [
+        "Fran Markowitz"
+      ],
+      "journal": "Anthropological Theory, 4(3): 329-352",
+      "dateText": "ספטמבר 2004",
+      "doiUrl": "https://doi.org/10.1177/1463499604045568",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/markowitz-culture-rights-recognition.jpg",
+        "altHe": "מפגש עם קהילת העבריים בדימונה, צילום המחשה להצגה ציבורית של זהות ומורשת",
+        "fitness": "high"
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "summaryHe": "מרקוביץ מראה ששיח תרבות יכול לבטא תביעה לכבוד ולהכרה. ביקורת על קיבוע תרבויות צריכה להקשיב גם לדובריהן.",
+      "summarySourceStatus": "Based on abstract only"
+    },
     {
       "slug": "hitman-arab-national-team-identity",
       "file": "hitman-arab-national-team-identity.html",
