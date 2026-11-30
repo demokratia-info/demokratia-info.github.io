@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "sampleSize": 6,
-  "seed": "2026-11-30-homepage-high-fit",
+  "seed": "2026-12-01-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
-  "fullTextHighFitPaperCount": 1039,
+  "fullTextHighFitPaperCount": 1040,
   "paperSlugs": [
     "democracy_sumud_pedagogy_as_linguistic_citizenship_palestinian_youth_in_israel_against_imposed_subjectivities_summary_he",
-    "democracy_the_nature_of_israel_s_public_policy_aimed_at_curbing_the_rise_in_property_prices_from_2008_2015_as_a_deriva_summary_he",
-    "doron-ageism-judicial-narratives",
+    "kagan-chesney-fire-film-gender-gap",
+    "democracy_civil_society_and_democracy_the_israeli_experience_summary_he",
     "democracy_coping_resources_trust_institutions_iron_swords_summary_he",
     "democracy_migrant_care_workers_industrial_citizenship_union_summary_he",
     "democracy_the_israeli_and_united_states_supreme_courts_a_comparative_reflection_on_their_symbols_images_summary_he"

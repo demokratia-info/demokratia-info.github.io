@@ -1,8 +1,285 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2284,
+  "paperCount": 2294,
   "papers": [
+    {
+      "slug": "roznai-mixed-constitutions",
+      "file": "roznai-mixed-constitutions.html",
+      "permalink": "/roznai-mixed-constitutions.html",
+      "sortKey": 202612010010,
+      "titleHe": "חוקות מעורבות: שילובים, רצפים ושינוי לאורך זמן",
+      "paperTitle": "What are We Talking About When We Talk About “Mixed Constitutions”? Towards a Typology of Constitutional Mixture",
+      "authorsCardHe": "יניב רוזנאי",
+      "sourceAuthors": [
+        "Yaniv Roznai"
+      ],
+      "journal": "The Law & Ethics of Human Rights, 16(2): 193–215",
+      "dateText": "25 בנובמבר 2022; פורסם מקוון ב־13 בפברואר 2023",
+      "doiUrl": "https://doi.org/10.1515/lehr-2022-2010",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/roznai-mixed-constitutions.jpg",
+        "altHe": "אולם המועצה הלאומית השווייצרית, צילום המחשה למוסדות ולחלוקת סמכויות חוקתית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "יניב רוזנאי מציע לבחון באילו מאפיינים ובאיזו מידה כל חוקה מעורבת. ההבחנה מחליפה תיוג בינארי בבחינת מוסדות, זהות, גמישות והיחס בין החוקה לחברה.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "kurzon-school-moment-silence",
+      "file": "kurzon-school-moment-silence.html",
+      "permalink": "/kurzon-school-moment-silence.html",
+      "sortKey": 202612010009,
+      "titleHe": "רגע של דומייה בבית הספר: שתיקה, דת ופרשנות חוקתית",
+      "paperTitle": "Moment of Silence: Constitutional Transparency and Judicial Control",
+      "authorsCardHe": "דניס קורזון",
+      "sourceAuthors": [
+        "Dennis Kurzon"
+      ],
+      "journal": "International Journal for the Semiotics of Law - Revue internationale de Sémiotique juridique, 24(2): 195–209",
+      "dateText": "יוני 2011; פורסם מקוון ב־25 בספטמבר 2010",
+      "doiUrl": "https://doi.org/10.1007/s11196-010-9205-6",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/kurzon-school-moment-silence.jpg",
+        "altHe": "איור של תלמידים בכיתה שקטה, להמחשת משמעויות שונות של רגע דומייה בבית ספר",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "דניס קורזון בוחן כיצד בתי משפט מפרשים רגע של דומייה במוסדות חינוך. ההבחנה בין שתיקה שיש בה טקסט לשתיקה התלויה במצב מאירה את המתח בין פעילות בית ספרית לבין האיסור החוקתי על מיסוד דת.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "ginio-constitutional-sultanate",
+      "file": "ginio-constitutional-sultanate.html",
+      "permalink": "/ginio-constitutional-sultanate.html",
+      "sortKey": 202612010008,
+      "titleHe": "הסולטאן בתוך סדר חוקתי: עיצוב שלטונו של מהמט רשאד",
+      "paperTitle": "Shaping the Constitutional Sultanate: The Reign of Mehmed Reşad (1909–18)",
+      "authorsCardHe": "אייל ג'יניאו",
+      "sourceAuthors": [
+        "Eyal Ginio"
+      ],
+      "journal": "Turkish Historical Review, 10(1): 50–70",
+      "dateText": "7 ביוני 2019",
+      "doiUrl": "https://doi.org/10.1163/18775462-01001003",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/ginio-constitutional-sultanate.jpg",
+        "altHe": "הסולטאן מהמט החמישי רשאד במהלך קבלת פנים בביטולה, בתצלום של האחים מנאקי",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "אייל ג'יניאו בוחן כיצד מהמט רשאד ביקש לשמר את מעמד הסולטאן באמצעות היסטוריה ודימוי ציבורי בתקופה חוקתית. שינוי בסמכויות המוסד לא ביטל את המאבק על יוקרתו ועל עתידו.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "elazar-swiss-communal-democracy",
+      "file": "elazar-swiss-communal-democracy.html",
+      "permalink": "/elazar-swiss-communal-democracy.html",
+      "sortKey": 202612010007,
+      "titleHe": "דמוקרטיה קהילתית וליברלית במסורת הפוליטית השווייצרית",
+      "paperTitle": "Communal Democracy and Liberal Democracy: An Outside Friend's Look at the Swiss Political Tradition",
+      "authorsCardHe": "דניאל אלעזר",
+      "sourceAuthors": [
+        "Daniel J. Elazar"
+      ],
+      "journal": "Publius: The Journal of Federalism, 23(2): 3–18",
+      "dateText": "אביב 1993",
+      "doiUrl": "https://doi.org/10.1093/oxfordjournals.pubjof.a038068",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/elazar-swiss-communal-democracy.jpg",
+        "altHe": "אספת התושבים בקנטון גלרוס בשווייץ בשנת 2009, צילום המחשה להשתתפות קהילתית",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "דניאל אלעזר מתאר את הפדרציה השווייצרית כמפגש בין חירות קהילתית לדמוקרטיה ליברלית. השילוב ביניהן מציב במרכז את היחס בין קהילות המנהלות את חייהן לבין עקרונות החירות של הפרט.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "eisenstadt-citizenship-identities",
+      "file": "eisenstadt-citizenship-identities.html",
+      "permalink": "/eisenstadt-citizenship-identities.html",
+      "sortKey": 202612010006,
+      "titleHe": "אזרחות וזהות קולקטיבית בעידן של שינוי מדינת הלאום",
+      "paperTitle": "Collective identities, public spheres, civil society and citizenship in the contemporary era – with some observations on the Israeli scene",
+      "authorsCardHe": "שמואל נח אייזנשטדט",
+      "sourceAuthors": [
+        "Shmuel Noah Eisenstadt"
+      ],
+      "journal": "Citizenship Studies, 12(3): 203–213",
+      "dateText": "יוני 2008; פורסם מקוון ב־28 באפריל 2008",
+      "doiUrl": "https://doi.org/10.1080/13621020802015354",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/eisenstadt-citizenship-identities.jpg",
+        "altHe": "איור של תושבים הנפגשים בכיכר ציבורית ליד מוסד אזרחי, להמחשת שייכות ודרכי השתתפות",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "שמואל נח אייזנשטדט מחבר את השינוי בזהויות ובאזרחות לגלובליזציה ולדרישות להשתתפות. הדיון מראה מדוע שאלת השייכות תלויה גם בגישה למוקדי החלטה בתוך המדינה ומעבר לה.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "ben-eliezer-state-civil-society",
+      "file": "ben-eliezer-state-civil-society.html",
+      "permalink": "/ben-eliezer-state-civil-society.html",
+      "sortKey": 202612010005,
+      "titleHe": "מיתוס החלוץ והגבול המטושטש בין המדינה לחברה האזרחית",
+      "paperTitle": "State Versus Civil Society? A Non‐Binary Model of Domination Through the Example of Israel",
+      "authorsCardHe": "אורי בן־אליעזר",
+      "sourceAuthors": [
+        "Uri Ben-Eliezer"
+      ],
+      "journal": "Journal of Historical Sociology, 11(3): 370–396",
+      "dateText": "ספטמבר 1998",
+      "doiUrl": "https://doi.org/10.1111/1467-6443.00068",
+      "topics": [
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/ben-eliezer-state-civil-society.jpg",
+        "altHe": "איור היסטורי של עבודה משותפת ביישוב חקלאי, להמחשת חלוציות וארגון החיים הציבוריים",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "אורי בן־אליעזר מנתח את מיתוס החלוץ כדי לערער על ההפרדה הפשוטה בין מדינה לחברה. טענתו היא שהשתתפות ציבורית פעילה יכולה גם לשעתק שליטה, כאשר השלטון קולט יוזמות חברתיות ומעצב את משמעותן.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "zaidise-civil-society-wartime",
+      "file": "zaidise-civil-society-wartime.html",
+      "permalink": "/zaidise-civil-society-wartime.html",
+      "sortKey": 202612010004,
+      "titleHe": "סיוע אזרחי בזמן מלחמה והלחץ להגביר פיקוח ממשלתי",
+      "paperTitle": "The Democratic Role, Function and Effect of Civil Society in Times of War: Learning from the Israeli Experience",
+      "authorsCardHe": "ערן זיידיס",
+      "sourceAuthors": [
+        "Eran Zaidise"
+      ],
+      "journal": "Democracy and Security, 4(1): 69–85",
+      "dateText": "25 במרץ 2008",
+      "doiUrl": "https://doi.org/10.1080/17419160801944159",
+      "topics": [
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/zaidise-civil-society-wartime.jpg",
+        "altHe": "איור של מתנדבים אורזים ציוד סיוע במרכז קהילתי לצד שיחה עם נציג רשות מקומית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "ערן זיידיס בוחן את יחסי המדינה והחברה האזרחית במלחמת לבנון השנייה. פעילות אזרחית מועילה ושומרת חוק עלולה להיתפס כאתגר ליכולת השלטון לשמור על סדר, ולעורר פיקוח המאיים על עצמאותה.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "huber-sanctions-civic-pressure",
+      "file": "huber-sanctions-civic-pressure.html",
+      "permalink": "/huber-sanctions-civic-pressure.html",
+      "sortKey": 202612010003,
+      "titleHe": "חברה אזרחית מול חברות העוקפות סנקציות על איראן",
+      "paperTitle": "Civil Society Against Sanction Busters in Iran: The Cases of Germany and Austria",
+      "authorsCardHe": "דניאלה הובר",
+      "sourceAuthors": [
+        "Daniela Huber"
+      ],
+      "journal": "Democracy and Security, 7(1): 38–56",
+      "dateText": "9 במרץ 2011",
+      "doiUrl": "https://doi.org/10.1080/17419166.2011.549077",
+      "topics": [
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/huber-sanctions-civic-pressure.jpg",
+        "altHe": "איור של שיחה בין פעילים אזרחיים לנציג חברה בכניסה למפעל, להמחשת אחריות עסקית ולחץ ציבורי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "דניאלה הובר בוחנת כיצד ארגוני סנגור מנסים לשכנע חברות להשתתף בסנקציות בינלאומיות. השוואת גרמניה ואוסטריה מציבה במרכז את הסמכות המוסרית של הארגונים ואת התמיכה הממשלתית שהם מגייסים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "edrey-constitutional-evolution",
+      "file": "edrey-constitutional-evolution.html",
+      "permalink": "/edrey-constitutional-evolution.html",
+      "sortKey": 202612010002,
+      "titleHe": "התפתחות חוקתית בישראל: זכויות יסוד, ביקורת שיפוטית והסכמה ציבורית",
+      "paperTitle": "The Israeli Constitutional Revolution/Evolution, Models of Constitutions, and a Lesson from Mistakes and Achievements",
+      "authorsCardHe": "יוסף מ' אדרעי",
+      "sourceAuthors": [
+        "Yoseph M. Edrey"
+      ],
+      "journal": "The American Journal of Comparative Law, 53(1): 77–123",
+      "dateText": "חורף 2005",
+      "doiUrl": "https://doi.org/10.1093/ajcl/53.1.77",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/edrey-constitutional-evolution.jpg",
+        "altHe": "בניין בית המשפט העליון בירושלים, צילום המחשה לדיון בהגנה שיפוטית על זכויות",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "יוסף אדרעי מציג את ההגנה החוקתית על זכויות כתהליך הדרגתי. לצד תמיכה בביקורת שיפוטית עצמאית הוא דורש ריסון בהענקת מעמד חוקתי לעמדות חברתיות וכלכליות שנויות במחלוקת.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "levy-war-casualties-democracy",
+      "file": "levy-war-casualties-democracy.html",
+      "permalink": "/levy-war-casualties-democracy.html",
+      "sortKey": 202612010001,
+      "titleHe": "מחיר המלחמה: הרכב הצבא, שכול ופיקוח אזרחי",
+      "paperTitle": "An Unbearable Price: War Casualties and Warring Democracies",
+      "authorsCardHe": "יגיל לוי",
+      "sourceAuthors": [
+        "Yagil Levy"
+      ],
+      "journal": "International Journal of Politics, Culture, and Society, 22(1): 69–82",
+      "dateText": "מרץ 2009; פורסם מקוון ב־25 במרץ 2009",
+      "doiUrl": "https://doi.org/10.1007/s10767-009-9048-x",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/levy-war-casualties-democracy.jpg",
+        "altHe": "אתר זיכרון לאסון המסוקים, להמחשת הקשר בין אובדן חיילים, זיכרון ציבורי ושיח על מלחמה",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "summaryHe": "יגיל לוי קושר בין ההרכב החברתי של הצבא לבין סוגי המחאה על נפילת חיילים. ההבחנה בין התנגדות למלחמה לבין דרישה לנהל אותה טוב יותר מבהירה כיצד שכול עשוי להגביל כוח צבאי או דווקא לחזקו.",
+      "summarySourceStatus": "Based on full text"
+    },
     {
       "slug": "shalhoub-khsheiboun-womens-voices",
       "file": "shalhoub-khsheiboun-womens-voices.html",
