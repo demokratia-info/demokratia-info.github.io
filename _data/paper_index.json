@@ -1,8 +1,291 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2294,
+  "paperCount": 2304,
   "papers": [
+    {
+      "slug": "peri-media-war-citizenship",
+      "file": "peri-media-war-citizenship.html",
+      "permalink": "/peri-media-war-citizenship.html",
+      "sortKey": 202612020010,
+      "titleHe": "מסיקור מציית לעימות: תקשורת, ביטחון ואזרחות בישראל",
+      "paperTitle": "Media, war and citizenship",
+      "authorsCardHe": "יורם פרי",
+      "sourceAuthors": [
+        "Yoram Peri"
+      ],
+      "journal": "The Communication Review, 3(4): 323–352",
+      "dateText": "דצמבר 1999",
+      "doiUrl": "https://doi.org/10.1080/10714429909368589",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/peri-media-war-citizenship.jpg",
+        "altHe": "מייק אוונס מראיין את עידו נתניהו בירושלים ב־2011, צילום המחשה לעבודת ראיון עיתונאית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "יורם פרי מפרש את השינוי ביחסי התקשורת ומערכת הביטחון כחלק משינוי באזרחות הישראלית. המעבר מכפיפות לעימות בשנות התשעים קשור אצלו לטכנולוגיה, למקצוע העיתונות ולהתחזקות יכולת האזרחים להשתתף בעיצוב החיים המשותפים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "dekel-agricultural-crime-political-mobilization",
+      "file": "dekel-agricultural-crime-political-mobilization.html",
+      "permalink": "/dekel-agricultural-crime-political-mobilization.html",
+      "sortKey": 202612020009,
+      "titleHe": "מאבק בפשיעה חקלאית כמנוף לגיוס פוליטי",
+      "paperTitle": "Mobilization against “agricultural terrorism” and the political-economy of agriculture in Israel",
+      "authorsCardHe": "תומר דקל",
+      "sourceAuthors": [
+        "Tomer Dekel"
+      ],
+      "journal": "Journal of Rural Studies, 72: 37–44",
+      "dateText": "1 בדצמבר 2019",
+      "doiUrl": "https://doi.org/10.1016/j.jrurstud.2019.10.018",
+      "topics": [
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/dekel-agricultural-crime-political-mobilization.jpg",
+        "altHe": "מטע לימונים במושב תלמים, צילום המחשה לחקלאות בישראל",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "תומר דקל מנתח כיצד חקלאים יהודים בישראל משתמשים במסגרת של ״טרור חקלאי״ ושל חלוציות כדי לגייס תמיכה, משאבים ושינוי משפטי. המאבק מוצג על רקע שחיקת המעמד החברתי והצטמצמות התמיכה המדינתית, דרך השומר החדש וחוק דרומי.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "stadler-lomsky-feder-ben-ari-haredi-citizenship",
+      "file": "stadler-lomsky-feder-ben-ari-haredi-citizenship.html",
+      "permalink": "/stadler-lomsky-feder-ben-ari-haredi-citizenship.html",
+      "sortKey": 202612020008,
+      "titleHe": "אזרחות חרדית דרך שירות, סיוע ורווחה",
+      "paperTitle": "Fundamentalism's encounters with citizenship: theHaredimin Israel",
+      "authorsCardHe": "נורית שטדלר, עדנה לומסקי־פדר, אייל בן־ארי",
+      "sourceAuthors": [
+        "Nurit Stadler",
+        "Edna Lomsky-Feder",
+        "Eyal Ben-Ari"
+      ],
+      "journal": "Citizenship Studies, 12(3): 215–231",
+      "dateText": "יוני 2008; פרסום מקוון: 28 באפריל 2008",
+      "doiUrl": "https://doi.org/10.1080/13621020802015388",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/stadler-lomsky-feder-ben-ari-haredi-citizenship.jpg",
+        "altHe": "מתנדב חרדי מסייע לאישה בכיסא גלגלים, איור בדיוני של השתתפות אזרחית דרך סיוע קהילתי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "נורית שטדלר, עדנה לומסקי־פדר ואייל בן־ארי בוחנים כיצד פעילות חרדית בצבא, בזק״א וביד שרה מעצבת דפוסים של השתתפות אזרחית. הניתוח קושר בין תרומה למדינה לבין שמירת מחויבות דתית, על רקע שינויים בביטחון ובשירותים החברתיים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "kartal-stratification-medical-activism-israel",
+      "file": "kartal-stratification-medical-activism-israel.html",
+      "permalink": "/kartal-stratification-medical-activism-israel.html",
+      "sortKey": 202612020007,
+      "titleHe": "מחאת רופאים: המחיר הלא־שוויוני של פעולה מקצועית",
+      "paperTitle": "The stratification of protest: A qualitative study of medical activism in Israel",
+      "authorsCardHe": "Aysecan Kartal",
+      "sourceAuthors": [
+        "Aysecan Kartal"
+      ],
+      "journal": "Social Science & Medicine, 412: 120053",
+      "dateText": "פרסום מקוון: 14 בנובמבר 2026; גיליון: ינואר 2027",
+      "doiUrl": "https://doi.org/10.1016/j.socscimed.2026.120053",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "democratic-backsliding-populism"
+      ],
+      "image": {
+        "src": "html_qa/kartal-stratification-medical-activism-israel.jpg",
+        "altHe": "רופאים בעלי נקודות מבט שונות משוחחים בחצר בית חולים, איור בדיוני לפעילות אזרחית מקצועית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "Aysecan Kartal מראה כי אקטיביזם רפואי בישראל אינו מחנה אחיד. ראיונות עם רופאים ממסלולי פעילות שונים מצביעים על הבדלים בהגדרת המשבר ועל תפקידם של מוסדות המקצוע בחלוקת המחיר של פעולה פוליטית בשם האתיקה.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "sharkansky-authority-federal-constitutional",
+      "file": "sharkansky-authority-federal-constitutional.html",
+      "permalink": "/sharkansky-authority-federal-constitutional.html",
+      "sortKey": 202612020006,
+      "titleHe": "ערעור על סמכות אינו בהכרח פדרליזם",
+      "paperTitle": "Challenges to Authority that are Significant, But Fall Short of Being Federal or Constitutional",
+      "authorsCardHe": "אירה שרקנסקי",
+      "sourceAuthors": [
+        "Ira Sharkansky"
+      ],
+      "journal": "Publius: The Journal of Federalism, 30(4): 1–24",
+      "dateText": "סתיו 2000",
+      "doiUrl": "https://doi.org/10.1093/oxfordjournals.pubjof.a030098",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/sharkansky-authority-federal-constitutional.jpg",
+        "altHe": "כיכר ספרא וקריית עיריית ירושלים, צילום המחשה למוסדות השלטון המקומי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "אירה שרקנסקי מבחין בין מגבלות מעשיות על שליטים לבין פדרליזם וחוקתנות. ביקורתו על דניאל אלעזר מאפשרת לזהות משא ומתן והתנגדות לסמכות במסורת היהודית ובישראל, בלי להעניק להם אוטומטית מעמד חוקתי.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "elazar-althusius-covenant-associations-liberty",
+      "file": "elazar-althusius-covenant-associations-liberty.html",
+      "permalink": "/elazar-althusius-covenant-associations-liberty.html",
+      "sortKey": 202612020005,
+      "titleHe": "אלתוזיוס: חירות דרך בריתות, קהילות ואגודות",
+      "paperTitle": "The multi-faceted covenant: The biblical approach to the problem of organizations, constitutions, and liberty as reflected in the thought of Johannes Althusius",
+      "authorsCardHe": "דניאל אלעזר",
+      "sourceAuthors": [
+        "Daniel J. Elazar"
+      ],
+      "journal": "Constitutional Political Economy, 2(2): 187–208",
+      "dateText": "מרץ 1991",
+      "doiUrl": "https://doi.org/10.1007/bf02404427",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/elazar-althusius-covenant-associations-liberty.jpg",
+        "altHe": "דיון של בני קהילה סביב הסכם באולם אגודה, איור היסטורי בדיוני לרעיון הברית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "דניאל אלעזר קורא את הגותו של יוהנס אלתוזיוס כחלופה לריכוז כוח במדינה מול יחידים מבודדים. משפחות, אגודות ורשויות ציבוריות נקשרות בהסכמות הדדיות שמגבילות שלטון, אך המודל ההיסטורי נשען גם על מסגרת דתית שאינה זהה לליברליזם בן זמננו.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "bandel-shaia-ifrah-shenkman-lgb-parenthood",
+      "file": "bandel-shaia-ifrah-shenkman-lgb-parenthood.html",
+      "permalink": "/bandel-shaia-ifrah-shenkman-lgb-parenthood.html",
+      "sortKey": 202612020004,
+      "titleHe": "שאיפות להורות בישראל ובפולין: סטיגמה צפויה ועידוד ילודה",
+      "paperTitle": "Parenthood Aspirations Among LGB Individuals in Poland and Israel: The Roles of Minority Stressors and Pronatalism",
+      "authorsCardHe": "Jerzy Bandel, Yuval Shaia, כפיר יפרח, גבע שנקמן",
+      "sourceAuthors": [
+        "Jerzy Bandel",
+        "Yuval Shaia",
+        "Kfir Ifrah",
+        "Geva Shenkman"
+      ],
+      "journal": "Sexuality Research and Social Policy",
+      "dateText": "19 בינואר 2026",
+      "doiUrl": "https://doi.org/10.1007/s13178-026-01279-9",
+      "topics": [
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/bandel-shaia-ifrah-shenkman-lgb-parenthood.jpg",
+        "altHe": "זוג נשים משוחחות על עתיד משפחתי עם צעצוע עץ, איור בדיוני של שאיפות להורות",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "השוואה בין לסביות, הומואים וביסקסואלים בישראל ובפולין קושרת שאיפות להורות לחשש מסטיגמה עתידית ולעמדות המעודדות ילודה. המשתתפים בישראל דיווחו על שאיפות גבוהות יותר, אך מחקר החתך אינו מוכיח שמדיניות מסוימת יצרה את ההבדל.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "elazar-liberty-american-federal-democracy",
+      "file": "elazar-liberty-american-federal-democracy.html",
+      "permalink": "/elazar-liberty-american-federal-democracy.html",
+      "sortKey": 202612020003,
+      "titleHe": "חירות אמריקאית בין זכויות הפרט למחויבות קהילתית",
+      "paperTitle": "‘To Secure the Blessings of Liberty’: Liberty and American Federal Democracy",
+      "authorsCardHe": "דניאל אלעזר",
+      "sourceAuthors": [
+        "Daniel J. Elazar"
+      ],
+      "journal": "Publius: The Journal of Federalism, 20(2): 1–12",
+      "dateText": "אביב 1990",
+      "doiUrl": "https://doi.org/10.1093/oxfordjournals.pubjof.a037866",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/elazar-liberty-american-federal-democracy.jpg",
+        "altHe": "אולם האספה באינדפנדנס הול בפילדלפיה, שבו נדונה ונחתמה חוקת ארצות הברית",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "דניאל אלעזר מציג את הפדרליזם האמריקאי כניסיון לחבר חירות אישית, הסכמה פוליטית וחיי קהילה. הניתוח מבחין בין חירות ללא ריסון לבין חירות הנשענת על כללים מוסכמים, ומראה גם כיצד אוטונומיה מדינתית שימשה בעבר להגנת הסדרים מפלים.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "gusacov-civil-solidarity-discriminating-laws",
+      "file": "gusacov-civil-solidarity-discriminating-laws.html",
+      "permalink": "/gusacov-civil-solidarity-discriminating-laws.html",
+      "sortKey": 202612020002,
+      "titleHe": "חינוך לסולידריות אזרחית כשחוקי המדינה מדירים",
+      "paperTitle": "Educating for Civil Solidarity in the Shadow of Discriminating Laws in a Multicultural Society: The Israeli Case as an Allegory",
+      "authorsCardHe": "ערן גוסקוב",
+      "sourceAuthors": [
+        "Eran Gusacov"
+      ],
+      "journal": "Studies in Philosophy and Education, 40(3): 317–335",
+      "dateText": "3 בינואר 2021",
+      "doiUrl": "https://doi.org/10.1007/s11217-020-09751-8",
+      "topics": [
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/gusacov-civil-solidarity-discriminating-laws.jpg",
+        "altHe": "מורה ותלמידים בשיחה בכיתת אזרחות, איור בדיוני של למידה משותפת",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "ערן גוסקוב בוחן את המתח בין חינוך לשותפות של כלל האזרחים לבין חקיקה שמבחינה בין קבוצות לאומיות. הוא מציע למורי אזרחות כלים של בירור ביקורתי, חשיפת קולות מודרים ופעולה משותפת, תוך שינוי מתוך המערכת החינוכית.",
+      "summarySourceStatus": "Based on full text"
+    },
+    {
+      "slug": "barak-erez-primaries-constitutional-effect",
+      "file": "barak-erez-primaries-constitutional-effect.html",
+      "permalink": "/barak-erez-primaries-constitutional-effect.html",
+      "sortKey": 202612020001,
+      "titleHe": "פריימריז אינם מבטיחים כנסת חזקה יותר",
+      "paperTitle": "The Primaries System and Its Constitutional Effect: Where is the Revolution?",
+      "authorsCardHe": "דפנה ברק־ארז",
+      "sourceAuthors": [
+        "Daphne Barak-Erez"
+      ],
+      "journal": "Theoretical Inquiries in Law, 3(1): 197–206",
+      "dateText": "2002; פרסום מקוון: 7 במאי 2002",
+      "doiUrl": "https://doi.org/10.2202/1565-3404.1048",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/barak-erez-primaries-constitutional-effect.jpg",
+        "altHe": "צילום היסטורי של הצבעה בבחירות לכנסת, להמחשת בחירת נציגים",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "summaryHe": "דפנה ברק־ארז מבחינה בין עצמאותם של חברי כנסת לבין כוחו של הפרלמנט כמוסד. ניתוח הפריימריז בישראל בשנות התשעים מראה מדוע ריבוי יוזמות אישיות עלול להתקיים לצד קושי בפיקוח מתמשך על הממשלה וביישום חוקים.",
+      "summarySourceStatus": "Based on full text"
+    },
     {
       "slug": "roznai-mixed-constitutions",
       "file": "roznai-mixed-constitutions.html",
