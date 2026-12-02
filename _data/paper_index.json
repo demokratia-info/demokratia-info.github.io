@@ -1,8 +1,65 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2304,
+  "paperCount": 2306,
   "papers": [
+    {
+      "slug": "talshir-greens-political-liberalism",
+      "file": "talshir-greens-political-liberalism.html",
+      "permalink": "/talshir-greens-political-liberalism.html",
+      "sortKey": 202612030002,
+      "titleHe": "הירוקים בגרמניה: מסוציאליזם אקולוגי לליברליזם פוליטי",
+      "paperTitle": "A threefold ideological analysis of Die Grünen: From ecologized socialism to political liberalism?",
+      "authorsCardHe": "גייל טלשיר",
+      "sourceAuthors": [
+        "Gayil Talshir"
+      ],
+      "journal": "Journal of Political Ideologies, 8(2): 157–184",
+      "dateText": "יוני 2003",
+      "doiUrl": "https://doi.org/10.1080/13569310306086",
+      "topics": [
+        "public-opinion-polarization-violence",
+        "institutions-civil-society-public-service",
+        "rights-equality-minorities"
+      ],
+      "image": {
+        "src": "html_qa/talshir-greens-political-liberalism.jpg",
+        "altHe": "מבקרים בתוך כיפת הרייכסטאג בברלין באוגוסט 2003, צילום המחשה לזירה הציבורית בגרמניה",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "summaryHe": "טלשיר מזהה במצע הירוקים מ־2002 שינוי מסוציאליזם אקולוגי לליברליזם המדגיש זכויות פרט והפרדה בין הפרטי לציבורי. לטענתה, בניית זהות פוליטית משותפת כרוכה בהתרחקות ממורשת הפמיניזם והשמאל החדש.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "shtern-shared-society-strategic-depoliticisation",
+      "file": "shtern-shared-society-strategic-depoliticisation.html",
+      "permalink": "/shtern-shared-society-strategic-depoliticisation.html",
+      "sortKey": 202612030001,
+      "titleHe": "חברה משותפת בירושלים בצל קיפאון מדיני",
+      "paperTitle": "Strategic depoliticisation: Shared society organisations amidst geopolitical deadlock",
+      "authorsCardHe": "מריק שטרן",
+      "sourceAuthors": [
+        "Marik Shtern"
+      ],
+      "journal": "Urban Studies, 63(13): 3042–3059",
+      "dateText": "8 באפריל 2026",
+      "doiUrl": "https://doi.org/10.1177/00420980261433447",
+      "topics": [
+        "institutions-civil-society-public-service",
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/shtern-shared-society-strategic-depoliticisation.jpg",
+        "altHe": "איור של מפגש קהילתי בחצר ירושלמית, להמחשת קשרים בין תושבים מקבוצות שונות",
+        "fitness": "high"
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "summaryHe": "ארגוני חברה משותפת בירושלים מתמקדים בקשרים בין קהילות ובזהות עירונית משותפת. מריק שטרן מפרש את ההימנעות מסוגיות הסכסוך כאסטרטגיה לשימור לגיטימציה ויכולת פעולה בעת קיפאון מדיני.",
+      "summarySourceStatus": "Based on abstract only"
+    },
     {
       "slug": "peri-media-war-citizenship",
       "file": "peri-media-war-citizenship.html",

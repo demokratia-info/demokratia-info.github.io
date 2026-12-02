@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "imageSize": {
     "width": 800,
     "height": 600,
@@ -66054,6 +66054,75 @@
       "provider": "Wikimedia Commons",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "file": "html_qa/shtern-shared-society-strategic-depoliticisation.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "shtern-shared-society-strategic-depoliticisation.html",
+      "usedBy": [
+        "shtern-shared-society-strategic-depoliticisation.html"
+      ],
+      "cardTitleHe": "חברה משותפת בירושלים בצל קיפאון מדיני",
+      "authorsHe": "מריק שטרן",
+      "visualDescriptionHe": "איור של מפגש קהילתי בחצר ירושלמית, להמחשת קשרים בין תושבים מקבוצות שונות",
+      "semanticDescriptionHe": "איור של מפגש קהילתי בחצר ירושלמית, להמחשת קשרים בין תושבים מקבוצות שונות. המחשה בלבד; אינה תיעוד של המחקר או של משתתפיו.",
+      "tags": [
+        "institutions-civil-society-public-service",
+        "public-opinion-polarization-violence",
+        "חברה משותפת",
+        "ירושלים",
+        "דה־פוליטיזציה",
+        "מפגש בין קהילות",
+        "זהות עירונית"
+      ],
+      "reuseGuidance": "Newly created or obtained for this paper only; must not be reused for future new papers.",
+      "createdDate": "2026-12-03",
+      "fitness": "high",
+      "fitnessSource": "paper_specific_visual_review",
+      "sha256": "6592c8150fc6a286a4782a348359e7797126b8c43156669086f6282d667cdf7f",
+      "qualityNotes": "Visually reviewed against the article subject; distinct composition, 800×600 JPEG.",
+      "sourceType": "generated",
+      "source": "OpenAI built-in image_gen",
+      "modifications": "Resized to 800×600 JPEG."
+    },
+    {
+      "file": "html_qa/talshir-greens-political-liberalism.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "talshir-greens-political-liberalism.html",
+      "usedBy": [
+        "talshir-greens-political-liberalism.html"
+      ],
+      "cardTitleHe": "הירוקים בגרמניה: מסוציאליזם אקולוגי לליברליזם פוליטי",
+      "authorsHe": "גייל טלשיר",
+      "visualDescriptionHe": "מבקרים בתוך כיפת הרייכסטאג בברלין באוגוסט 2003, צילום המחשה לזירה הציבורית בגרמניה",
+      "semanticDescriptionHe": "מבקרים בתוך כיפת הרייכסטאג בברלין באוגוסט 2003, צילום המחשה לזירה הציבורית בגרמניה. המחשה בלבד; אינה תיעוד של המחקר או של משתתפיו.",
+      "tags": [
+        "public-opinion-polarization-violence",
+        "institutions-civil-society-public-service",
+        "rights-equality-minorities",
+        "הירוקים בגרמניה",
+        "ליברליזם פוליטי",
+        "זכויות הפרט",
+        "זכויות קולקטיביות",
+        "אידיאולוגיה"
+      ],
+      "reuseGuidance": "Newly created or obtained for this paper only; must not be reused for future new papers.",
+      "createdDate": "2026-12-03",
+      "fitness": "standard",
+      "fitnessSource": "paper_specific_visual_review",
+      "sha256": "8574495e2f2acd7c5b2f48e6ded9724a091887797f3c9f633d850ca7e8a086f5",
+      "qualityNotes": "Visually reviewed against the article subject; distinct composition, 800×600 JPEG.",
+      "sourceType": "wikimedia",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_Reichstag_dome_(2).jpg",
+      "creator": "Joseolgon",
+      "provider": "Wikimedia Commons · התאמת גודל ל־800×600",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Resized to 800×600 JPEG; adaptation distributed under CC BY-SA 4.0.",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Interior_of_Reichstag_dome_%282%29.jpg",
+      "directImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Interior_of_Reichstag_dome_%282%29.jpg"
     }
   ],
   "topicGraphics": [
