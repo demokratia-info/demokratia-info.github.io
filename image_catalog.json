@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-06",
   "imageSize": {
     "width": 800,
     "height": 600,
@@ -66123,6 +66123,101 @@
       "modifications": "Resized to 800×600 JPEG; adaptation distributed under CC BY-SA 4.0.",
       "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Interior_of_Reichstag_dome_%282%29.jpg",
       "directImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Interior_of_Reichstag_dome_%282%29.jpg"
+    },
+    {
+      "file": "html_qa/soroudi-poetry-constitutional-revolution-iran-part-one.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "soroudi-poetry-constitutional-revolution-iran-part-one.html",
+      "usedBy": [
+        "soroudi-poetry-constitutional-revolution-iran-part-one.html"
+      ],
+      "cardTitleHe": "שירה ומהפכה חוקתית באיראן: בין מסורת ספרותית לשינוי פוליטי",
+      "authorsHe": "שרה סורודי",
+      "visualDescriptionHe": "איור המחשה של משורר וקהל בחצר פרסית לצד בית דפוס; הדמויות והאירוע בדיוניים",
+      "semanticDescriptionHe": "A fictional early twentieth-century Persian courtyard poetry gathering beside a printing workshop. All papers are blank; no actual person or historical event is depicted.",
+      "tags": [
+        "rights-equality-minorities",
+        "constitutionalism-courts-rule-of-law",
+        "public-opinion-polarization-violence"
+      ],
+      "qualityNotes": "New asset, visually reviewed and resized to 800x600. Standard fitness: contextual illustration rather than direct evidence of the article's claims.",
+      "createdDate": "2026-12-06",
+      "fitness": "standard",
+      "fitnessSource": "paper_specific_visual_review",
+      "sourceType": "generated",
+      "creator": "OpenAI",
+      "provider": "OpenAI",
+      "license": "Generated site asset",
+      "source": "OpenAI image generation",
+      "reuseGuidance": "Newly generated for this paper only; do not reuse for future new papers."
+    },
+    {
+      "file": "html_qa/cohen-three-ketarim-jewish-constitutional-history.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "cohen-three-ketarim-jewish-constitutional-history.html",
+      "usedBy": [
+        "cohen-three-ketarim-jewish-constitutional-history.html"
+      ],
+      "cardTitleHe": "שלושת הכתרים: חלוקת סמכות במסורת הפוליטית היהודית",
+      "authorsHe": "סטיוארט א׳ כהן",
+      "visualDescriptionHe": "פנים בית הכנסת הפורטוגזי באמסטרדם, צילום המחשה למרחב קהילתי יהודי",
+      "semanticDescriptionHe": "Documentary view of the Portuguese Synagogue in Amsterdam; contextual illustration of a Jewish communal space, not a depiction of the three ketarim.",
+      "tags": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "qualityNotes": "New asset, visually reviewed and resized to 800x600. Standard fitness: contextual illustration rather than direct evidence of the article's claims.",
+      "createdDate": "2026-12-06",
+      "fitness": "standard",
+      "fitnessSource": "paper_specific_visual_review",
+      "sourceType": "wikimedia_commons",
+      "creator": "Txllxt TxllxT",
+      "provider": "Wikimedia Commons · חיתוך והתאמת גודל ל־800×600",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Daniel_Meyerplein_-_Portuguese_Synagogue_1675_-_Interior_View_I.jpg",
+      "modifications": "Cropped and resized to 800×600 JPEG; adaptation distributed under CC BY-SA 4.0.",
+      "source": "Txllxt TxllxT / Wikimedia Commons",
+      "directImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Amsterdam_-_Daniel_Meyerplein_-_Portuguese_Synagogue_1675_-_Interior_View_I.jpg",
+      "sourceDate": "2018-07-31",
+      "sourceDimensions": "3976x2652",
+      "reuseGuidance": "Newly obtained for this paper only; do not reuse for future new papers."
+    },
+    {
+      "file": "html_qa/soroudi-poetry-constitutional-revolution-iran-part-two.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "soroudi-poetry-constitutional-revolution-iran-part-two.html",
+      "usedBy": [
+        "soroudi-poetry-constitutional-revolution-iran-part-two.html"
+      ],
+      "cardTitleHe": "משוררי המהפכה החוקתית באיראן: מוצא חברתי, מחאה ורדיפה",
+      "authorsHe": "שרה סורודי",
+      "visualDescriptionHe": "בית המהפכה החוקתית בתבריז, צילום המחשה לרקע ההיסטורי של שירת התקופה",
+      "semanticDescriptionHe": "Documentary view of Constitution House in Tabriz; contextual illustration of the constitutional movement, not a depiction of the poets or events studied.",
+      "tags": [
+        "rights-equality-minorities",
+        "public-opinion-polarization-violence",
+        "constitutionalism-courts-rule-of-law"
+      ],
+      "qualityNotes": "New asset, visually reviewed and resized to 800x600. Standard fitness: contextual illustration rather than direct evidence of the article's claims.",
+      "createdDate": "2026-12-06",
+      "fitness": "standard",
+      "fitnessSource": "paper_specific_visual_review",
+      "sourceType": "wikimedia_commons",
+      "creator": "Sima Farshid",
+      "provider": "Wikimedia Commons · חיתוך והתאמת גודל ל־800×600",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Constitution_House.jpg",
+      "modifications": "Cropped and resized to 800×600 JPEG; adaptation distributed under CC BY-SA 4.0.",
+      "source": "Sima Farshid / Wikimedia Commons",
+      "directImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Constitution_House.jpg",
+      "sourceDate": "2016-06-14",
+      "sourceDimensions": "2895x1637",
+      "reuseGuidance": "Newly obtained for this paper only; do not reuse for future new papers."
     }
   ],
   "topicGraphics": [

@@ -1,8 +1,94 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2306,
+  "paperCount": 2309,
   "papers": [
+    {
+      "slug": "soroudi-poetry-constitutional-revolution-iran-part-one",
+      "file": "soroudi-poetry-constitutional-revolution-iran-part-one.html",
+      "permalink": "/soroudi-poetry-constitutional-revolution-iran-part-one.html",
+      "sortKey": 202612060003,
+      "titleHe": "שירה ומהפכה חוקתית באיראן: בין מסורת ספרותית לשינוי פוליטי",
+      "paperTitle": "Poet and Revolution: The Impact of Iran's Constitutional Revolution on the Social and Literary Outlook of the Poets of the Time: Part I",
+      "authorsCardHe": "שרה סורודי",
+      "sourceAuthors": [
+        "Sorour Soroudi"
+      ],
+      "journal": "Iranian Studies, 12(1–2), 3–41",
+      "dateText": "1979",
+      "doiUrl": "https://doi.org/10.1080/00210867908701549",
+      "topics": [
+        "rights-equality-minorities",
+        "constitutionalism-courts-rule-of-law",
+        "public-opinion-polarization-violence"
+      ],
+      "image": {
+        "src": "html_qa/soroudi-poetry-constitutional-revolution-iran-part-one.jpg",
+        "altHe": "איור המחשה של משורר וקהל בחצר פרסית לצד בית דפוס; הדמויות והאירוע בדיוניים",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "summaryHe": "המהפכה החוקתית באיראן שינתה את השקפות המשוררים ואת יצירתם, אך חידוש פוליטי לא חייב נטישה של צורות מסורתיות. סורודי קושרת את השירה לביקורת חברתית ומראה מדוע אין לייחס לכל משוררי התקופה השקפה אחידה על דת, עוני ומעמד הנשים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "cohen-three-ketarim-jewish-constitutional-history",
+      "file": "cohen-three-ketarim-jewish-constitutional-history.html",
+      "permalink": "/cohen-three-ketarim-jewish-constitutional-history.html",
+      "sortKey": 202612060002,
+      "titleHe": "שלושת הכתרים: חלוקת סמכות במסורת הפוליטית היהודית",
+      "paperTitle": "The Concept of the Three Ketarim: Its Place in Jewish Political Thought and Its Implications for a Study of Jewish Constitutional History",
+      "authorsCardHe": "סטיוארט א׳ כהן",
+      "sourceAuthors": [
+        "Stuart A. Cohen"
+      ],
+      "journal": "AJS Review, 9(1), 27–54",
+      "dateText": "1984",
+      "doiUrl": "https://doi.org/10.1017/s0364009400000799",
+      "topics": [
+        "constitutionalism-courts-rule-of-law",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/cohen-three-ketarim-jewish-constitutional-history.jpg",
+        "altHe": "פנים בית הכנסת הפורטוגזי באמסטרדם, צילום המחשה למרחב קהילתי יהודי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "summaryHe": "מושג שלושת הכתרים מאפשר לבחון את ההנהגה היהודית דרך תורה, כהונה ומלכות. כהן מדגיש מקורות סמכות ודרכי מינוי שונים, לצד מצבים של שיתוף וריכוז כוח. המסגרת מפנה את תשומת הלב למורכבות המוסדית של מסורת דתית ולגבולות ההשוואה למוסדות מודרניים.",
+      "summarySourceStatus": "Based on abstract only"
+    },
+    {
+      "slug": "soroudi-poetry-constitutional-revolution-iran-part-two",
+      "file": "soroudi-poetry-constitutional-revolution-iran-part-two.html",
+      "permalink": "/soroudi-poetry-constitutional-revolution-iran-part-two.html",
+      "sortKey": 202612060001,
+      "titleHe": "משוררי המהפכה החוקתית באיראן: מוצא חברתי, מחאה ורדיפה",
+      "paperTitle": "Poet and Revolution: The Impact of Iran's Constitutional Revolution on the Social and Literary Outlook of the Poets of the Time: Part II",
+      "authorsCardHe": "שרה סורודי",
+      "sourceAuthors": [
+        "Sorour Soroudi"
+      ],
+      "journal": "Iranian Studies, 12(3–4), 239–273",
+      "dateText": "1979",
+      "doiUrl": "https://doi.org/10.1080/00210867908701557",
+      "topics": [
+        "rights-equality-minorities",
+        "public-opinion-polarization-violence",
+        "constitutionalism-courts-rule-of-law"
+      ],
+      "image": {
+        "src": "html_qa/soroudi-poetry-constitutional-revolution-iran-part-two.jpg",
+        "altHe": "בית המהפכה החוקתית בתבריז, צילום המחשה לרקע ההיסטורי של שירת התקופה",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "summaryHe": "סורודי קושרת את מחשבת המשורר פרוח׳י יזדי למוצאו כבן איכרים, לעבודתו כפועל ולרדיפות שעבר. הדיון במשוררים נוספים מציג מחלוקות ביחס לשלטון, לדת ולזהות לאומית. הוא מחדד את המפגש בין חופש הביטוי, ניסיון חברתי ומאבק פוליטי בלי להניח שכל המשוררים החזיקו באותה עמדה.",
+      "summarySourceStatus": "Based on abstract only"
+    },
     {
       "slug": "talshir-greens-political-liberalism",
       "file": "talshir-greens-political-liberalism.html",
