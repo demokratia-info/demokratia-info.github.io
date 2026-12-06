@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "imageSize": {
     "width": 800,
     "height": 600,
@@ -66218,6 +66218,32 @@
       "sourceDate": "2016-06-14",
       "sourceDimensions": "2895x1637",
       "reuseGuidance": "Newly obtained for this paper only; do not reuse for future new papers."
+    },
+    {
+      "file": "html_qa/jamal-media-democracy-palestinian-state-formation.jpg",
+      "width": 800,
+      "height": 600,
+      "primaryArticle": "jamal-media-democracy-palestinian-state-formation.html",
+      "usedBy": [
+        "jamal-media-democracy-palestinian-state-formation.html"
+      ],
+      "cardTitleHe": "תקשורת ודמוקרטיה ברשות הפלסטינית: ריבוי כלי תקשורת מול שליטה פוליטית",
+      "authorsHe": "אמל ג׳מאל",
+      "visualDescriptionHe": "איור המחשה בדיוני של עיתונאים באולפן מקומי לצד חדר שבו מתקיים דיון ציבורי",
+      "semanticDescriptionHe": "Fictional late-1990s local television newsroom beside a civic discussion room; an editorial illustration of press independence and political control, not a reconstruction of a named person or event.",
+      "tags": [
+        "public-opinion-polarization-violence",
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "qualityNotes": "Newly generated painterly editorial illustration, visually reviewed with blank documents and cassette labels, resized to 800x600. Standard fitness: conceptual illustration, not documentary evidence.",
+      "createdDate": "2026-12-07",
+      "fitness": "standard",
+      "fitnessSource": "paper_specific_visual_review",
+      "sourceType": "generated",
+      "creator": "OpenAI image generation",
+      "provider": "איור שנוצר בבינה מלאכותית; הדמויות והאירוע בדיוניים",
+      "reuseGuidance": "Created for this paper only; do not reuse for future new papers."
     }
   ],
   "topicGraphics": [

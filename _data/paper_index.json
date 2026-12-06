@@ -1,8 +1,37 @@
 {
   "version": 1,
   "description": "Compact duplicate-checking and nightly-update index generated from _papers/*.md. Do not edit by hand; run scripts/validate_sources.py --write-index.",
-  "paperCount": 2309,
+  "paperCount": 2310,
   "papers": [
+    {
+      "slug": "jamal-media-democracy-palestinian-state-formation",
+      "file": "jamal-media-democracy-palestinian-state-formation.html",
+      "permalink": "/jamal-media-democracy-palestinian-state-formation.html",
+      "sortKey": 202612070001,
+      "titleHe": "תקשורת ודמוקרטיה ברשות הפלסטינית: ריבוי כלי תקשורת מול שליטה פוליטית",
+      "paperTitle": "State-formation, the media and the prospects of democracy in Palestine",
+      "authorsCardHe": "אמל ג׳מאל",
+      "sourceAuthors": [
+        "Amal Jamal"
+      ],
+      "journal": "Media, Culture & Society, 22(4), 497–505 · Commentary",
+      "dateText": "יולי 2000",
+      "doiUrl": "https://doi.org/10.1177/016344300022004007",
+      "topics": [
+        "public-opinion-polarization-violence",
+        "rights-equality-minorities",
+        "institutions-civil-society-public-service"
+      ],
+      "image": {
+        "src": "html_qa/jamal-media-democracy-palestinian-state-formation.jpg",
+        "altHe": "איור המחשה בדיוני של עיתונאים באולפן מקומי לצד חדר שבו מתקיים דיון ציבורי",
+        "fitness": "standard"
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "summaryHe": "ריבוי עיתונים ותחנות שידור אינו מבטיח מרחב ציבורי דמוקרטי. בניתוח התקשורת ברשות הפלסטינית בשנות התשעים, אמל ג׳מאל מראה כיצד מינויים פוליטיים, הוראות חוק עמומות, לחץ חיצוני וצנזורה עצמית מצמצמים ביקורת. המבחן המעשי הוא עצמאות עיתונאית ויכולת הציבור לעקוב אחר פעולת השלטון ולדון בה.",
+      "summarySourceStatus": "Based on full text"
+    },
     {
       "slug": "soroudi-poetry-constitutional-revolution-iran-part-one",
       "file": "soroudi-poetry-constitutional-revolution-iran-part-one.html",
