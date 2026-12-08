@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "sampleSize": 6,
-  "seed": "2026-12-08-homepage-high-fit",
+  "seed": "2026-12-09-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
@@ -10,8 +10,8 @@
     "democracy_constitutional_blitz_backsliding_summary_he",
     "democracy_news_knowledge_affective_polarization_summary_he",
     "democracy_political_scientists_civic_studies_summary_he",
-    "democracy_muslim_vote_exclusion_group_voting_europe_summary_he",
+    "democracy_gender_gaps_public_opinion_expression_summary_he",
     "democracy_jewish_israeli_attitudes_human_rights_organizations_patriotism_summary_he",
-    "democracy_religion_and_democracy_in_israel_summary_he"
+    "democracy_meso_institutions_unbundling_summary_he"
   ]
 }
