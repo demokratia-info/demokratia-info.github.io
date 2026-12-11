@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "sampleSize": 6,
-  "seed": "2026-12-11-homepage-high-fit",
+  "seed": "2026-12-12-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
     "democracy_constitutional_borrowing_religious_exclusion_summary_he",
-    "democracy_precautionary_demand_for_education_inequality_and_technological_progress_summary_he",
+    "democracy_socioeconomic_status_psychological_mediation_participation_summary_he",
     "democracy_liberal_jewish_identity_and_the_pedagogy_of_israel_education_summary_he",
     "democracy_gender_gaps_public_opinion_expression_summary_he",
     "democracy_jewish_israeli_attitudes_human_rights_organizations_patriotism_summary_he",
-    "democracy_dynamics_of_dis_trust_between_the_news_media_and_their_audience_the_case_of_the_april_2019_israeli_exit_poll_summary_he"
+    "democracy_does_intra_party_democracy_affect_levels_of_trust_in_parties_the_cases_of_belgium_and_israel_summary_he"
   ]
 }
