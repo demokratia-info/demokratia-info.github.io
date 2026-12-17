@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "sampleSize": 6,
-  "seed": "2026-12-17-homepage-high-fit",
+  "seed": "2026-12-18-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
-    "democracy_judicial_administrative_review_in_times_of_discontent_the_israeli_supreme_court_and_the_second_summary_he",
+    "democracy_political_grief_and_ambiguous_loss_in_a_threatened_democracy_psychological_distress_and_civic_responses_duri_summary_he",
     "democracy_values_voting_israel_1988_summary_he",
     "democracy_do_institutions_cause_growth_summary_he",
     "democracy_ultra_orthodox_disability_rights_translation_summary_he",
-    "democracy_jewish_israeli_attitudes_human_rights_organizations_patriotism_summary_he",
+    "democracy_government_crises_italy_israel_covid_summary_he",
     "democracy_does_intra_party_democracy_affect_levels_of_trust_in_parties_the_cases_of_belgium_and_israel_summary_he"
   ]
 }
