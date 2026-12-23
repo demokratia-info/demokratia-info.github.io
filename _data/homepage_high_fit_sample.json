@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "sampleSize": 6,
-  "seed": "2026-12-23-homepage-high-fit",
+  "seed": "2026-12-24-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
     "democracy_academic_institutions_state_of_war_gaza_israel_conflict_summary_he",
     "democracy_pegasus_cyber_espionage_legitimation_summary_he",
-    "democracy_popular_culture_youth_cross_cutting_talk_summary_he",
+    "democracy_political_engagement_trust_efficacy_israel_2022_summary_he",
     "democracy_work_experiences_of_ethnic_minority_nurses_a_qualitative_study_summary_he",
     "democracy_economic_growth_and_decline_with_endogenous_property_rights_summary_he",
-    "democracy_police_collective_labour_rights_constitutionalism_summary_he"
+    "democracy_democratic_school_counterhegemonic_alternative_summary_he"
   ]
 }
