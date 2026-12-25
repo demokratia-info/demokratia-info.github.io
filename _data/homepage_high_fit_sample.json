@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "sampleSize": 6,
-  "seed": "2026-12-25-homepage-high-fit",
+  "seed": "2026-12-26-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
     "democracy_the_dynamics_of_state_religion_issues_on_the_agenda_in_israel_the_case_of_the_right_to_die_with_dignity_passiv_summary_he",
     "democracy_equality_contact_interventions_jews_arabs_israel_summary_he",
-    "democracy_political_engagement_trust_efficacy_israel_2022_summary_he",
+    "democracy_judicial_reform_spark_october_7_war_summary_he",
     "democracy_work_experiences_of_ethnic_minority_nurses_a_qualitative_study_summary_he",
     "democracy_economic_growth_and_decline_with_endogenous_property_rights_summary_he",
-    "democracy_democratic_school_counterhegemonic_alternative_summary_he"
+    "democracy_upholding_democracy_in_a_global_pandemic_the_israeli_elections_experience_summary_he"
   ]
 }
