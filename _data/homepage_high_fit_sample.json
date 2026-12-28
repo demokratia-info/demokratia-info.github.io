@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "sampleSize": 6,
-  "seed": "2026-12-28-homepage-high-fit",
+  "seed": "2026-12-29-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
     "democracy_encroachment_and_reaction_of_civil_society_in_non_liberal_democracies_the_case_of_isra_summary_he",
-    "democracy_equality_contact_interventions_jews_arabs_israel_summary_he",
-    "democracy_judicial_rhetoric_government_lawyers_and_human_rights_the_case_of_the_israeli_high_court_of_ju_summary_he",
+    "democracy_multiple_discrimination_postpartum_depression_israel_summary_he",
+    "democracy_regime_classification_backsliding_summary_he",
     "bareket-fiske-gendered-arrangements-men",
     "democracy_migration_redistribution_voting_summary_he",
     "democracy_upholding_democracy_in_a_global_pandemic_the_israeli_elections_experience_summary_he"
