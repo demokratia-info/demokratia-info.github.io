@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "sampleSize": 6,
-  "seed": "2027-01-01-homepage-high-fit",
+  "seed": "2027-01-02-homepage-high-fit",
   "selectionMode": "Nightly rotation from papers whose summarySourceStatus is Based on full text and whose image.fitness is high. Keeps existing eligible spotlight papers and randomly replaces two per run, with unique image.src values, duplicate-image byte checks, and light topic and visual-family diversity constraints. If the existing sample contains ineligible papers, replaces enough entries to restore a fully eligible sample.",
   "replacementCount": 2,
   "fullTextHighFitPaperCount": 1042,
   "paperSlugs": [
-    "democracy_redistribution_support_question_wording_meaning_summary_he",
+    "democracy_socio_ethnic_pluralism_arab_high_schools_israel_summary_he",
     "democracy_values_voting_israel_1988_summary_he",
     "democracy_regime_classification_backsliding_summary_he",
     "berkowitz-school-climate-equal-opportunity",
-    "democracy_language_law_in_israel_summary_he",
+    "democracy_esther_hayut_israeli_constitutional_crises_summary_he",
     "democracy_anti_corruption_judicial_reform_comparative_summary_he"
   ]
 }
